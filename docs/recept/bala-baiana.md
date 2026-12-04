@@ -33,7 +33,7 @@ Brasilianskt godis från Bahia: mjuka kokoskulor av kondenserad mjölk, doppade 
 |---:|---|
 | 200 g | strösocker (ca 2,3 dl) |
 | 1,2 dl | vatten |
-| 1 tsk | citronsaft, pressad |
+| 1 tsk | vitvinsvinäger |
 | | flingsalt |
 
 ## Gör så här
@@ -48,7 +48,7 @@ Brasilianskt godis från Bahia: mjuka kokoskulor av kondenserad mjölk, doppade 
 ### Karamell och doppning
 
 5. Lägg fram ett lätt smort bakplåtspapper och flingsaltet intill spisen – doppningen går fort.
-6. Blanda socker, vatten och citronsaft i en liten kastrull och rör tills allt socker är fuktat. Sätt på medelvärme (6 av 9) och rör inte mer efter det.
+6. Blanda socker, vatten och vinäger i en liten kastrull och rör tills allt socker är fuktat. Sätt på medelvärme (6 av 9) och rör inte mer efter det.
 7. Koka till 150 °C (Thermapen), ca 10–12 min. Lagen är då ljust gyllene, och en droppe i ett glas iskallt vatten hårdnar direkt och knäcks som glas. Dra kastrullen av värmen.
 8. Luta kastrullen så att karamellen samlas. Doppa en kula i taget, snabbt, låt överflödet rinna av och ställ den på bakplåtspappret. Strö flingsalt över direkt, medan skalet är klibbigt.
 9. Tjocknar karamellen innan alla kulor är doppade: värm den några sekunder på låg värme tills den är rinnig igen.
