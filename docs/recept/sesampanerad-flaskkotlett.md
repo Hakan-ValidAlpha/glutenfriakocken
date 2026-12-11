@@ -58,7 +58,7 @@ Tunt bankad, torrsaltad fläskkotlett i trestegspanering med glutenfri panko och
 | Mängd | Ingrediens |
 |---:|---|
 | 6 msk | ketchup |
-| 2 msk | vitvinsvinäger (eller risvinäger) |
+| 2 msk | risvinäger (eller vitvinsvinäger) |
 | 2 tsk | dijonsenap |
 
 **Lime- och sesamyoghurt**
