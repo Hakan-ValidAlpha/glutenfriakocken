@@ -9,7 +9,7 @@ Layouten är definierad i `docs/metod.md` (avsnitt *Kortets struktur*) och kontr
 
 ## Arbetsgång
 
-1. **Läs** `docs/metod.md`, `docs/utrustning.md` och – vid ändring – hela det befintliga kortet. Sök efter befintligt kort innan du skapar ett nytt (`ls docs/recept/`).
+1. **Läs** `docs/metod.md`, `docs/utrustning.md`, `docs/lardomar.md` och – vid ändring – hela det befintliga kortet. Sök efter befintligt kort innan du skapar ett nytt (`ls docs/recept/`).
 2. **Utgå från mallen** `mall.md` i den här mappen. Kopiera den, byt ut allt i hakparenteser, stryk `## Tidsplan` och `## Servering` om de inte behövs. Inga andra sektioner får läggas till eller tas bort.
 3. **Ingredienserna först**, som inköpslista: en tabell per grupp, rubrikrad `| Mängd | Ingrediens |`, skiljerad `|---:|---|`, **en vara per rad**. Skriv aldrig `A + B`, `A eller B`, `A, B och C` i en ingredienscell – dela upp i rader. Alternativ till samma vara i parentes: `fläskfärs (eller blandfärs)`. Förberedelse efter kommatecken: `gul lök, finhackad`. Samma vara på flera ställen: en rad med totalen och fördelningen i parentes. Skafferivaror (salt, olja, smör) står med. Ingen separat inköpslista någonstans på kortet.
 4. **Stegen** numreras 1…N genom hela *Gör så här*. Faser markeras med `### Rubrik` eller fetstilta tidsmarkörer (`**T−30 min**`), men numreringen fortsätter. Varje steg har temperatur, tid och ett sensoriskt riktmärke där det går.

@@ -1,6 +1,6 @@
 # Instruktioner för Claude i detta repo
 
-Detta är hushållets receptdatabas och enda sanningskälla för receptkort. Läs `docs/metod.md` först — den definierar format, frontmatter, struktur och loggregler. Läs `docs/utrustning.md` innan du föreslår teknik eller ingredienser. Ladda skillen `receptkort` (`.claude/skills/receptkort/SKILL.md`) innan du skriver eller skriver om ett kort — den innehåller mallen och checklistan.
+Detta är hushållets receptdatabas och enda sanningskälla för receptkort. Läs `docs/metod.md` först — den definierar format, frontmatter, struktur och loggregler. Läs `docs/utrustning.md` innan du föreslår teknik eller ingredienser. Läs `docs/lardomar.md` innan du skriver ett kort eller anpassar ett recept i chatten — den listar misstag som inte får upprepas; lägg till en post där när en lagning misslyckas av ett skäl som kan drabba andra rätter. Ladda skillen `receptkort` (`.claude/skills/receptkort/SKILL.md`) innan du skriver eller skriver om ett kort — den innehåller mallen och checklistan.
 
 ## Vid varje ändring av ett kort
 1. Läs hela kortet innan du ändrar.
